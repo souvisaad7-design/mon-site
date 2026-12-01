@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatimetou</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo">Fatimetou</a>
+      <nav>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Bienvenue sur mon site</h1>
+        <p>Un site simple, rapide et élégant, construit en HTML et CSS.</p>
+        <a href="#contact" class="btn">Me contacter</a>
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2>À propos</h2>
+        <p>Je suis passionnée par le web et la création de projets numériques. Ce site présente mon travail et la manière de me joindre.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Design web</h3>
+            <p>Des pages claires et agréables, pensées pour l'utilisateur.</p>
+          </article>
+          <article class="card">
+            <h3>Développement</h3>
+            <p>Des sites rapides et responsives en HTML et CSS.</p>
+          </article>
+          <article class="card">
+            <h3>Conseil</h3>
+            <p>Un accompagnement pour lancer votre présence en ligne.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" onsubmit="return false;">
+          <label for="nom">Nom</label>
+          <input id="nom" type="text" placeholder="Votre nom" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="vous@exemple.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Votre message"></textarea>
+          <button type="submit" class="btn">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Fatimetou. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>
